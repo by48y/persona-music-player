@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="theme-color" content="#0b0c10">
+  <meta name="description" content="Velvet Radio, pemutar soundtrack Persona buatan penggemar. Tiga dunia, tiga frekuensi.">
+  <title>Velvet Radio — Persona Sound Archive</title>
+  <link rel="icon" href="assets/radio.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="devices.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#view">Lewati ke konten</a>
+  <div class="shell" id="shell">
+    <header class="topbar">
+      <button class="brand" data-action="home" aria-label="Velvet Radio, pilih dunia"><img src="assets/radio.svg" alt="" width="40" height="40"><span>VELVET<span class="brand-secondary">RADIO</span><small>PERSONA SOUND ARCHIVE</small></span></button>
+      <nav aria-label="Menu utama"><button data-action="favorites">Favorit</button><button data-action="queue">Antrean <span id="queue-count">0</span></button><button data-action="about">Tentang</button></nav>
+    </header>
+    <div class="layout" id="layout">
+      <main id="view" tabindex="-1"></main>
+      <aside id="dock" class="dock" hidden aria-label="Pemutar aktif">
+        <div class="dock-label"><span class="signal"></span> <span id="play-status" role="status">Menyiapkan pemutar</span></div>
+        <div id="youtube-frame"></div>
+        <p id="player-message" role="status" hidden></p>
+        <button class="dock-title" data-action="show-player" id="dock-title"></button>
+        <div id="dock-controls" class="transport"></div>
+        <div class="dock-footer"><a id="youtube-link" target="_blank" rel="noopener">Buka di YouTube ↗</a><button data-action="close-player">Tutup pemutar</button></div>
+      </aside>
+    </div>
+    <footer class="footer"><span>VELVET RADIO <b>//</b> ARSIP MUSIK PERSONA</span><span>PROYEK PENGGEMAR · BUKAN SITUS RESMI ATLUS</span></footer>
+  </div>
+  <template id="transport">
+    <label class="seek"><span class="sr">Progres lagu</span><input data-control="seek" type="range" min="0" max="0" value="0" step="0.1" disabled></label>
+    <div class="times"><span data-time="current">0:00</span><span data-time="duration">0:00</span></div>
+    <div class="transport-buttons">
+      <button data-action="shuffle" type="button" aria-label="Acak" aria-pressed="false"></button><button data-action="previous" type="button" aria-label="Sebelumnya"></button><button class="primary-play" data-action="play" type="button" aria-label="Putar"></button><button data-action="next" type="button" aria-label="Berikutnya"></button><button data-action="repeat" type="button" aria-label="Ulang lagu" aria-pressed="false"></button>
+    </div>
+    <label class="volume"><span data-icon="volume" aria-hidden="true"></span><span class="sr">Volume</span><input data-control="volume" type="range" min="0" max="100" value="75"></label>
+  </template>
+</body>
+</html>

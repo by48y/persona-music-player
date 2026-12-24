@@ -1,0 +1,15 @@
+node_modules/
+.agents/
+.claude/
+.audit/
+skills-lock.json
+*.log
+prompt-antigravity-persona-ringkas.md
+referensi-banyak/*
+!referensi-banyak/gambar/
+referensi-banyak/gambar/*
+!referensi-banyak/gambar/*layar-judul*.png
+!referensi-banyak/gambar/persona3-2.jpg
+!referensi-banyak/gambar/persona4-ui-1.png
+!referensi-banyak/gambar/persona5-1.jpg
+!referensi-banyak/gambar/SUMBER-GAMBAR.md
