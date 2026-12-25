@@ -1,0 +1,186 @@
+/* Theme-Specific Scene Transitions (P3R Card Flip + Ripple, P4R TV Static + CRT Beam, P5R Diagonal Slash) */
+
+.st-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-transition);
+  overflow: hidden;
+  pointer-events: auto;
+  isolation: isolate;
+}
+
+/* === REDUCED MOTION CROSSFADE === */
+.st-reduced-veil {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+}
+.st-reduced-veil--p3r { background: #0A33B7; }
+.st-reduced-veil--p4r { background: #160707; }
+.st-reduced-veil--p5r { background: #010101; }
+
+/* === P3R: 3D TAROT CARD FLIP + RADIAL CYAN WATER RIPPLE === */
+.st-p3-wash {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 50% 50%, #1F7DDE 0%, #0A33B7 46%, #0E1F4E 100%);
+  opacity: 0;
+}
+.st-p3-ripple {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 64vmin;
+  height: 64vmin;
+  margin-left: -32vmin;
+  margin-top: -32vmin;
+  border-radius: 50%;
+  border: 5px solid rgba(51, 220, 252, 0.92);
+  box-shadow: 0 0 36px rgba(51, 220, 252, 0.55), inset 0 0 28px rgba(181, 239, 251, 0.45);
+  transform: scale(0.08);
+  opacity: 0;
+}
+.st-p3-ripple--2 {
+  border-width: 3px;
+  border-color: rgba(181, 239, 251, 0.8);
+}
+.st-p3-stage {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  perspective: 1200px;
+}
+.st-p3-card {
+  position: relative;
+  width: min(210px, 42vw);
+  height: min(320px, 64vw);
+  transform-style: preserve-3d;
+  opacity: 0;
+}
+.st-p3-card-face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  border: 3px solid #33DCFC;
+  background: linear-gradient(155deg, #0E1F4E 0%, #0A33B7 55%, #07143D 100%);
+  box-shadow: 0 22px 60px rgba(0, 0, 0, 0.65), inset 0 0 0 6px rgba(181, 239, 251, 0.22);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 14px;
+}
+.st-p3-card-face--back {
+  transform: rotateY(180deg);
+  background: linear-gradient(155deg, #FBFCFD 0%, #B5EFFB 100%);
+  border-color: #0A33B7;
+  color: #0A33B7;
+}
+.st-p3-card-num {
+  font: italic 900 18px / 1 var(--font-p3-display);
+  letter-spacing: 0.16em;
+  color: #33DCFC;
+}
+.st-p3-card-face--back .st-p3-card-num {
+  color: #0A33B7;
+}
+.st-p3-card-seal {
+  width: 96px;
+  height: 96px;
+}
+.st-p3-card-label {
+  font: italic 800 22px / 1 var(--font-p3-display);
+  letter-spacing: 0.12em;
+  color: #FBFCFD;
+}
+.st-p3-card-face--back .st-p3-card-label {
+  color: #FD0202;
+}
+
+/* === P4R: CANVAS TV STATIC NOISE + CRT HORIZONTAL BEAM POWER-ON === */
+.st-p4-backdrop {
+  position: absolute;
+  inset: 0;
+  background: #0A0909;
+  opacity: 0;
+}
+.st-p4-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  image-rendering: pixelated;
+  opacity: 0;
+}
+.st-p4-scanlines {
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(0deg, rgba(0, 0, 0, 0.42) 0 2px, transparent 2px 4px);
+  pointer-events: none;
+}
+.st-p4-beam {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  height: 100vh;
+  margin-top: -50vh;
+  background: linear-gradient(180deg, rgba(254, 246, 58, 0.9), #FFFFFF 50%, rgba(254, 246, 58, 0.9));
+  box-shadow: 0 0 42px #FEF63A, 0 0 90px #FFFFFF;
+  transform: scaleX(0.02) scaleY(0.012);
+  opacity: 0;
+}
+.st-p4-osd {
+  position: absolute;
+  right: 36px;
+  top: 28px;
+  font: 700 22px / 1 var(--font-p3-display);
+  letter-spacing: 0.14em;
+  color: #33EE10;
+  text-shadow: 0 0 12px rgba(51, 238, 16, 0.7);
+  opacity: 0;
+}
+
+/* === P5R: 3-PANEL -20deg DIAGONAL SLASH === */
+.st-p5-panel {
+  position: absolute;
+  top: -30%;
+  bottom: -30%;
+  left: -30%;
+  width: 165%;
+  transform: translate3d(-115%, 0, 0) skewX(-20deg);
+  will-change: transform;
+}
+.st-p5-panel--red {
+  background: #EC0506;
+  box-shadow: 10px 0 0 #010101;
+}
+.st-p5-panel--black {
+  background: repeating-linear-gradient(-20deg, #010101 0 36px, #140203 36px 46px);
+  border-left: 8px solid #FAFBFB;
+  border-right: 8px solid #FC0226;
+}
+.st-p5-panel--white {
+  background: #FAFBFB;
+  border-left: 10px solid #010101;
+  border-right: 6px solid #3BFBEF;
+}
+.st-p5-mark {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+  opacity: 0;
+}
+.st-p5-mark span {
+  background: #010101;
+  color: #FAFBFB;
+  border: 3px solid #FAFBFB;
+  padding: 10px 28px;
+  font: 400 clamp(32px, 5vw, 56px) / 1 var(--font-p5-a);
+  letter-spacing: 0.08em;
+  transform: skewX(-12deg) rotate(-4deg);
+  box-shadow: 8px 8px 0 #EC0506;
+}
