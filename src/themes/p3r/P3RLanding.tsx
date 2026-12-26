@@ -229,7 +229,7 @@ export function P3RLanding() {
     if (playingTrackId === track.id && duration > 0) return formatTime(duration);
     const metaDur = durations[track.id];
     if (metaDur && metaDur > 0) return formatTime(metaDur);
-    return `${track.bpmHint} BPM`;
+    return formatTime(track.durationSec);
   };
 
   const hasMiniPlayer = Boolean(playingTrackId);

@@ -2,7 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import gsap from 'gsap';
 import { useGSAP } from '@gsap/react';
 import { sfxEngine } from '../../audio/SfxEngine';
-import { ASSETS, assetUrl, filterTracks } from '../../data/tracks';
+import { ASSETS, assetUrl, filterTracks, formatTime } from '../../data/tracks';
 import { useAppStore } from '../../store/useAppStore';
 import type { MoodFilter } from '../../types';
 import './p5r.css';
@@ -604,7 +604,7 @@ export function P5RLanding() {
                       </button>
 
                       <div className="p5r-row-dur">
-                        {isCurrentlyPlaying && isPlaying ? 'ON' : `${track.bpmHint} BPM`}
+                        {isCurrentlyPlaying && isPlaying ? 'ON' : formatTime(track.durationSec)}
                       </div>
                     </div>
                   </div>

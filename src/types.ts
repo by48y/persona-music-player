@@ -20,6 +20,7 @@ export interface Track {
   moodLabel: string;
   context: string;
   audioPath: string;
+  durationSec: number;
   bpmHint: number;
   accentNote: string;
 }

@@ -77,10 +77,10 @@ export function AboutModal() {
           </div>
 
           <div className="so-card">
-            <strong className="so-section-label">Audio Lokal Offline &amp; Cara Mengganti Berkas</strong>
+            <strong className="so-section-label">Audio Lokal Offline (12 Trek MP3 Terintegrasi)</strong>
             <p className="so-setting-desc" style={{ marginTop: 0 }}>
-              Pemutaran berjalan 100% offline langsung dari berkas audio lokal di{' '}
-              <span className="so-code">public/audio/&#123;p3r,p4r,p5r&#125;/*.mp3</span> (tanpa embed YouTube dan tanpa dialog unggah). Trek bawaan berupa aransemen instrumental fan-tribute aman hak cipta dengan dinamika bass nyata untuk uji visualisasi FFT; Anda dapat mengganti tiap berkas <span className="so-code">.mp3</span> 1:1 memakai nama berkas yang sama untuk koleksi pribadi.
+              Pemutaran berjalan 100% langsung dari 12 berkas MP3 lokal di{' '}
+              <span className="so-code">public/audio/&#123;p3r,p4r,p5r&#125;/*.mp3</span> tanpa membuka YouTube, tanpa embed pihak ketiga, dan tanpa dialog pilih berkas. Seluruh beat visualization digerakkan langsung oleh Web Audio API <span className="so-code">AnalyserNode</span> dari sinyal bass asli lagu yang sedang berbunyi.
             </p>
           </div>
 

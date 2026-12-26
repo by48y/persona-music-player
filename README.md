@@ -99,30 +99,24 @@ npm run preview
 
 ---
 
-## Cara Mengganti Berkas Audio Lokal (12 Trek Offline)
+## Daftar 12 Berkas Audio Lokal (Offline MP3)
 
-Website ini **tidak memakai embed YouTube** dan **tidak memakai pemilih/unggah berkas** di browser — pemutaran berjalan 100% offline langsung dari folder `public/audio/`.
+Website ini **tidak memakai embed YouTube** dan **tidak memakai pemilih/unggah berkas** di browser — pemutaran berjalan 100% langsung dari 12 berkas `.mp3` lokal yang sudah terintegrasi di folder `public/audio/{p3r,p4r,p5r}/`. Bila ingin mengganti lagu dengan versi lokal lain, cukup timpa berkas dengan nama persis seperti tabel berikut tanpa mengubah kode.
 
-Repositori sudah menyertakan 12 berkas MP3 bawaan berupa *fan-tribute instrumental groove* aman hak cipta agar audio dan visualisasi bass Web Audio API langsung berjalan saat dibuka. Untuk memutar koleksi berkas `.mp3` pribadi Anda secara lokal:
-
-1. Siapkan berkas `.mp3` lokal milik Anda sendiri.
-2. Timpa berkas di folder `public/audio/{p3r,p4r,p5r}/` dengan **nama berkas persis seperti tabel di bawah**.
-3. **Tidak perlu mengubah satu baris kode pun** — durasi lagu dan spektrum bass akan terbaca otomatis dari berkas baru saat halaman dimuat ulang (`npm run dev` atau `npm run build`).
-
-| # | Seri | Judul Lagu | Path Berkas Lokal (`public/...`) | Suasana |
-| :-: | :--- | :--- | :--- | :--- |
-| 01 | Persona 3 Reload | Full Moon Full Life | `public/audio/p3r/full-moon-full-life.mp3` | Semangat |
-| 02 | Persona 3 Reload | Mass Destruction | `public/audio/p3r/mass-destruction.mp3` | Pertempuran |
-| 03 | Persona 3 Reload | Color Your Night | `public/audio/p3r/color-your-night.mp3` | Santai |
-| 04 | Persona 3 Reload | Memories of You | `public/audio/p3r/memories-of-you.mp3` | Sedih |
-| 05 | Persona 4 Revival | Reach Out To The Truth -Revival- | `public/audio/p4r/reach-out-to-the-truth.mp3` | Pertempuran |
-| 06 | Persona 4 Revival | Your Affection | `public/audio/p4r/your-affection.mp3` | Semangat |
-| 07 | Persona 4 Revival | Signs of Love | `public/audio/p4r/signs-of-love.mp3` | Santai |
-| 08 | Persona 4 Revival | Time To Make History | `public/audio/p4r/time-to-make-history.mp3` | Pertempuran |
-| 09 | Persona 5 Royal | Last Surprise | `public/audio/p5r/last-surprise.mp3` | Pertempuran |
-| 10 | Persona 5 Royal | Life Will Change | `public/audio/p5r/life-will-change.mp3` | Semangat |
-| 11 | Persona 5 Royal | Beneath the Mask | `public/audio/p5r/beneath-the-mask.mp3` | Santai |
-| 12 | Persona 5 Royal | Rivers in the Desert | `public/audio/p5r/rivers-in-the-desert.mp3` | Pertempuran |
+| # | Seri | Judul Lagu | Path Berkas Lokal (`public/...`) | Durasi | Suasana |
+| :-: | :--- | :--- | :--- | :-: | :--- |
+| 01 | Persona 3 Reload | Full Moon Full Life | `public/audio/p3r/full-moon-full-life.mp3` | `4:53` | Semangat |
+| 02 | Persona 3 Reload | Mass Destruction | `public/audio/p3r/mass-destruction.mp3` | `3:05` | Pertempuran |
+| 03 | Persona 3 Reload | Color Your Night | `public/audio/p3r/color-your-night.mp3` | `3:47` | Santai |
+| 04 | Persona 3 Reload | Memories of You | `public/audio/p3r/memories-of-you.mp3` | `6:39` | Sedih |
+| 05 | Persona 4 Revival | Reach Out To The Truth -Revival- | `public/audio/p4r/reach-out-to-the-truth.mp3` | `3:22` | Pertempuran |
+| 06 | Persona 4 Revival | Your Affection | `public/audio/p4r/your-affection.mp3` | `2:52` | Semangat |
+| 07 | Persona 4 Revival | Signs of Love | `public/audio/p4r/signs-of-love.mp3` | `3:00` | Santai |
+| 08 | Persona 4 Revival | Time To Make History | `public/audio/p4r/time-to-make-history.mp3` | `2:31` | Pertempuran |
+| 09 | Persona 5 Royal | Last Surprise | `public/audio/p5r/last-surprise.mp3` | `3:55` | Pertempuran |
+| 10 | Persona 5 Royal | Life Will Change | `public/audio/p5r/life-will-change.mp3` | `4:22` | Semangat |
+| 11 | Persona 5 Royal | Beneath the Mask | `public/audio/p5r/beneath-the-mask.mp3` | `4:37` | Santai |
+| 12 | Persona 5 Royal | Rivers in the Desert | `public/audio/p5r/rivers-in-the-desert.mp3` | `5:15` | Pertempuran |
 
 ---
 

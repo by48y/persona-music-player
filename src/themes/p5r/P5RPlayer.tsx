@@ -895,7 +895,7 @@ export function P5RPlayer() {
                     0{track.trackNumber} · {track.title}
                   </span>
                   <span className="p5r-qt-meta">
-                    {isNow ? (isPlaying ? 'PLAYING' : 'PAUSED') : `${track.bpmHint} BPM`}
+                    {isNow ? (isPlaying ? 'PLAYING' : 'PAUSED') : formatTime(track.durationSec)}
                   </span>
                 </button>
               );
